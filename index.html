@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jude Arjun P. Tomonas - Student Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* Navigation */
+        nav {
+            background: #2c3e50;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav .logo {
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(44, 62, 80, 0.7), rgba(44, 62, 80, 0.7)), 
+                        url('https://picsum.photos/id/1059/1600/800') center/cover no-repeat;
+            color: #fff;
+            text-align: center;
+            padding: 6rem 2rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: #fff;
+            padding: 0.7rem 1.5rem;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #2980b9;
+        }
+
+        /* Sections */
+        .section {
+            padding: 4rem 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #2c3e50;
+            font-size: 2rem;
+        }
+
+        .bg-light {
+            background: #ecf0f1;
+        }
+
+        /* Info Card */
+        .info-card {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        .info-card p {
+            margin: 0.7rem 0;
+            font-size: 1.1rem;
+        }
+
+        /* Skills & Hobbies Grid */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #3498db;
+            margin-bottom: 1rem;
+        }
+
+        /* Goal & Quote */
+        .goal-box, .quote-box {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            margin-top: 1.5rem;
+        }
+
+        .quote-box {
+            background: #3498db;
+            color: #fff;
+            font-style: italic;
+            font-size: 1.2rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <div class="logo">Jude | Portfolio</div>
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#goal">Goal & Quote</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero">
+            <h1>Jude Arjun P. Tomonas</h1>
+            <p>Nickname: Jude | Age: 20 | Birthday: October 27, 2005</p>
+            <p>3rd Year BS IT Student | University of Mindanao Tagum College</p>
+            <a href="#about" class="btn">Learn More</a>
+        </div>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <div class="info-card">
+            <p><strong>Full Name:</strong> Jude Arjun P. Tomonas</p>
+            <p><strong>Nickname:</strong> Jude</p>
+            <p><strong>Age:</strong> 20 years old</p>
+            <p><strong>Birthday:</strong> October 27, 2005</p>
+            <p><strong>Education:</strong> 3rd Year College at <strong>University of Mindanao Tagum College</strong></p>
+            <p><strong>Course:</strong> Bachelor of Science in Information Technology (BS IT)</p>
+            <p>I am a dedicated IT student passionate about learning technology, building projects, and improving my skills to become a successful IT professional in the future.</p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-light">
+        <h2>My Skills</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Basic Web Development</h3>
+                <p>Building simple and responsive websites using HTML and CSS.</p>
+            </div>
+            <div class="card">
+                <h3>Database Management</h3>
+                <p>Organizing, storing, and managing data effectively.</p>
+            </div>
+            <div class="card">
+                <h3>Programming Fundamentals</h3>
+                <p>Understanding logic, algorithms, and basic coding concepts.</p>
+            </div>
+            <div class="card">
+                <h3>Office & Design Tools</h3>
+                <p>Proficient in Microsoft Excel, Word, and Adobe Photoshop.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies" class="section">
+        <h2>My Hobbies</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>🎮 Playing Online MOBA Games</h3>
+                <p>Enjoying strategy games that improve teamwork and quick thinking.</p>
+            </div>
+            <div class="card">
+                <h3>🔍 Exploring New Things</h3>
+                <p>Curious to learn new technologies, ideas, and experiences every day.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goal & Quote Section -->
+    <section id="goal" class="section bg-light">
+        <h2>My Goal & Belief</h2>
+        <div class="goal-box">
+            <h3>🎯 My Goal</h3>
+            <p>To succeed in my program and become a successful IT professional who can contribute to the industry and help others through technology.</p>
+        </div>
+        <div class="quote-box">
+            <p>"Everything happens for a reason"</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Jude Arjun P. Tomonas | University of Mindanao Tagum College</p>
+    </footer>
+</body>
+</html>
